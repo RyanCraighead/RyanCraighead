@@ -4,7 +4,9 @@ Toronto-based software builder working across agent tooling, web systems, automa
 
 I like small, direct software with a clear job: tools that connect systems, remove workflow friction, and make local tasks easier to repeat.
 
-![Ryan Craighead’s Codex usage, streaks and daily token activity](https://raw.githubusercontent.com/RyanCraighead/RyanCraighead/codex-stats/codex-stats.png)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/RyanCraighead/RyanCraighead/codex-stats/codex-stats.png" width="80%" alt="Ryan Craighead’s Codex usage, streaks and daily token activity">
+</p>
 
 ## Current Focus
 
