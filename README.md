@@ -26,5 +26,5 @@ I like small, direct software with a clear job: tools that connect systems, remo
 
 ## Links
 
-- Portfolio: [RyanCraighead.com](RyanCraighead.com)
-- Repositories: [github.com/RyanCraighead?tab=repositories](https://github.com/RyanCraighead?tab=repositories)
+- Portfolio: [RyanCraighead.com](https://ryancraighead.com)
+- Repositories: [github.com/RyanCraighead](https://github.com/RyanCraighead?tab=repositories)
