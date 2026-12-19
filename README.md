@@ -8,6 +8,10 @@ I like small, direct software with a clear job: tools that connect systems, remo
   <img src="https://raw.githubusercontent.com/RyanCraighead/RyanCraighead/codex-stats/codex-stats.png" width="80%" alt="Ryan Craighead’s Codex usage, streaks and daily token activity">
 </p>
 
+<p align="center">
+  <img src="https://trophy.ryglcloud.net/?username=RyanCraighead&amp;theme=nightowl&amp;no-frame=true&amp;no-bg=true&amp;margin-w=4&amp;cache_seconds=86400" alt="Ryan Craighead’s GitHub trophies">
+</p>
+
 ## Current Focus
 
 - VR mods, mainly flat-screen-to-VR conversions.
